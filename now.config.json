@@ -1,0 +1,15 @@
+{
+  "scope": "x_vmk_campus_360_e",
+  "scopeId": "8b60950356de1abee9de5b60c59689ab",
+  "name": "Campus 360 Experience",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}

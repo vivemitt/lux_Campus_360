@@ -1,0 +1,14 @@
+{
+  "name": "Campus 360 Experience",
+  "projectId": "x_vmk_campus_360_e_campus_360_experience",
+  "basename": "campus-360-experience",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}
